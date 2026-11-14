@@ -81,26 +81,6 @@
       "type": "stack"
     },
     {
-      "era": "Advanced",
-      "line": "Shipyards",
-      "src": "tech_modifications.png",
-      "techs": [
-        "Modifications"
-      ],
-      "text": "Opens the Mods tree: fit researched Mods to warships built at a Shipyard.",
-      "type": "stack"
-    },
-    {
-      "era": "Experimental",
-      "line": "Shipyards",
-      "src": "tech_variants.png",
-      "techs": [
-        "Variants"
-      ],
-      "text": "Shipyards can build every weapon variant: Pulsar, Breacher, Ravager, Inhibitor and Disruptor.",
-      "type": "stack"
-    },
-    {
       "era": "",
       "line": "Fortification",
       "src": "tech_garrison_guns.png",

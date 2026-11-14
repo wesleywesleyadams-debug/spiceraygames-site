@@ -16,7 +16,7 @@
       "link": "constructs/1",
       "link_folder": "constructs__1",
       "src": "art_02_shipyard.png",
-      "text": "A Constructor builds one with no research needed.",
+      "text": "A Constructor builds a plain Shipyard with no research needed; it fabricates the Dart, Hammer, Vanguard and Sovereign.",
       "title": "Shipyards",
       "type": "card"
     }

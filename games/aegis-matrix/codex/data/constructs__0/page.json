@@ -20,7 +20,7 @@
     },
     {
       "src": "img_02_ship_depot_pulsar.png",
-      "text": "Builds warships (starbases don't): a hull with the variant and researched Mod you pick (see Shipyards below).",
+      "text": "Builds the four generalist warships (starbases don't); each trait has a Shipyard of its own (see Shipyards below).",
       "title": "Shipyard",
       "type": "card"
     },
@@ -52,11 +52,11 @@
       "type": "image"
     },
     {
-      "text": "Construct guns get flat extra reach, so every gun hits a corvette at max range from any angle.",
+      "text": "Construct guns get flat extra reach, so every gun hits a fighter at max range from any angle.",
       "type": "text"
     },
     {
-      "text": "The bonus ignores Mods and Munitions research.",
+      "text": "Construct guns are lasers, and the bonus ignores Munitions research.",
       "type": "text"
     }
   ],

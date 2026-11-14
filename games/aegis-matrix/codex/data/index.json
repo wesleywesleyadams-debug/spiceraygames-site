@@ -27,17 +27,12 @@
         {
           "folder": "combat__variants",
           "id": "combat/variants",
-          "title": "Variants"
+          "title": "Traits"
         },
         {
           "folder": "combat__mods",
           "id": "combat/mods",
-          "title": "Weapon Mods"
-        },
-        {
-          "folder": "combat__matchups",
-          "id": "combat/matchups",
-          "title": "Matchups"
+          "title": "Weapons"
         },
         {
           "folder": "combat__jobs",
@@ -102,11 +97,6 @@
           "folder": "research__science",
           "id": "research/science",
           "title": "Science"
-        },
-        {
-          "folder": "research__mods",
-          "id": "research/mods",
-          "title": "Mods"
         },
         {
           "folder": "research__constructs",
@@ -340,17 +330,12 @@
     {
       "folder": "combat__variants",
       "id": "combat/variants",
-      "title": "Variants"
+      "title": "Traits"
     },
     {
       "folder": "combat__mods",
       "id": "combat/mods",
-      "title": "Weapon Mods"
-    },
-    {
-      "folder": "combat__matchups",
-      "id": "combat/matchups",
-      "title": "Matchups"
+      "title": "Weapons"
     },
     {
       "folder": "combat__jobs",
@@ -411,11 +396,6 @@
       "folder": "research__science",
       "id": "research/science",
       "title": "Science"
-    },
-    {
-      "folder": "research__mods",
-      "id": "research/mods",
-      "title": "Mods"
     },
     {
       "folder": "research__constructs",

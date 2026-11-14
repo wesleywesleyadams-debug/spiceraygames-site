@@ -10,11 +10,19 @@
       "type": "image"
     },
     {
-      "text": "A Shipyard builds a hull with the variant and Mod you pick.",
+      "text": "The plain Shipyard builds the four generalists; each trait Shipyard builds only its own four ships.",
       "type": "text"
     },
     {
-      "text": "A Constructor builds one with no research needed. Click a box in its grid to choose a variant and Mod, then a hull to queue it; prices are on Combat > Weapon Mods.",
+      "text": "A Constructor builds a plain Shipyard with no research needed; it fabricates the Dart, Hammer, Vanguard and Sovereign.",
+      "type": "text"
+    },
+    {
+      "text": "Each trait tech lets a Constructor build that trait's Shipyard (Pulsar Shipyard, Breacher Shipyard and so on) at the same price, which fabricates only that trait's four ships.",
+      "type": "text"
+    },
+    {
+      "text": "Every ship still needs its class tech.",
       "type": "text"
     },
     {

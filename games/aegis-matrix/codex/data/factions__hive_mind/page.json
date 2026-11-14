@@ -108,7 +108,7 @@
         "Drones",
         "Matriarchs"
       ],
-      "text": "Each Shipyard regularly spawns free warships: corvettes, then destroyers, then cruisers.",
+      "text": "Each Shipyard regularly spawns free warships: fighters, then bombers, then starships.",
       "type": "stack"
     },
     {

@@ -1,162 +1,95 @@
 {
   "blocks": [
     {
-      "text": "Weapon Mods",
+      "text": "Weapons",
       "type": "heading"
     },
     {
-      "text": "What a Mod changes, and what each one is built for.",
+      "text": "Every warship's own weapon, and the tricks some of them carry.",
       "type": "text"
     },
     {
-      "text": "A Mod changes what a warship fires. Research it once, then pick it whenever a Shipyard builds a warship.",
+      "text": "Every warship is a fixed design with a weapon of its own; nothing is fitted or swapped. Lasers, kinetics, missiles, arcs, beams, needles, orbs and pods each behave differently, and some ships carry a special ability as well.",
       "type": "text"
     },
     {
-      "text": "Nothing can be fitted after a ship is built, and Starbases, Outposts and Defense Batteries take no Mods.",
-      "type": "text"
-    },
-    {
-      "kind": "shipyard",
-      "src": "art_01_shipyard.png",
-      "type": "image"
-    },
-    {
-      "text": "A Shipyard builds a hull with the variant and Mod you pick.",
-      "type": "text"
-    },
-    {
-      "text": "What each Mod is built for",
+      "text": "Every warship's weapon",
       "type": "heading"
     },
     {
-      "src": "mod_02_mod_gatling_battery.png",
-      "text": "One target at a time, shredded up close.",
-      "title": "Gatling Sentry",
-      "type": "card"
-    },
-    {
-      "src": "mod_03_mod_flak_cannons.png",
-      "text": "Shredding a swarm of corvettes.",
-      "title": "Flak Cannons",
-      "type": "card"
-    },
-    {
-      "src": "mod_04_mod_rail_cannons.png",
-      "text": "One rod punches through everything in its path.",
-      "title": "Rail Gun",
-      "type": "card"
-    },
-    {
-      "src": "mod_05_mod_arc_emitters.png",
-      "text": "Packs of small ships flying close together.",
-      "title": "Arc Emitters",
-      "type": "card"
-    },
-    {
-      "src": "mod_06_mod_tractor_beams.png",
-      "text": "Pinning enemies in place for the fleet.",
-      "title": "Tractor Beams",
-      "type": "card"
-    },
-    {
-      "src": "mod_07_mod_ion_lance.png",
-      "text": "One big target, held under the beam.",
-      "title": "Ion Lance",
-      "type": "card"
-    },
-    {
-      "src": "mod_08_mod_homing_missiles.png",
-      "text": "Fast targets that dodge ordinary shots.",
-      "title": "Homing Missiles",
-      "type": "card"
-    },
-    {
-      "src": "mod_09_mod_missile_barrage.png",
-      "text": "Opening a fight on a group from long range.",
-      "title": "Missile Barrage",
-      "type": "card"
-    },
-    {
-      "src": "mod_10_mod_proton_torpedoes.png",
-      "text": "Corvettes hunting a big ship from range.",
-      "title": "Proton Torpedoes",
-      "type": "card"
-    },
-    {
-      "src": "mod_11_mod_interceptor_drones.png",
-      "text": "Guarding an area against raiders.",
-      "title": "Interceptor Drones",
-      "type": "card"
-    },
-    {
-      "src": "mod_12_mod_seeker_needles.png",
-      "text": "Strung-out lines of ships, pierced one after another.",
-      "title": "Seeker Drones",
-      "type": "card"
-    },
-    {
-      "src": "mod_13_mod_cluster_bombs.png",
-      "text": "A bombing run over a tight formation.",
-      "title": "Cluster Bombs",
-      "type": "card"
-    },
-    {
-      "text": "Cost",
+      "text": "Carrier hangar",
       "type": "heading"
     },
     {
-      "text": "Corvettes have one nose gun; a turret-type Mod gives them one hidden nose turret.",
+      "text": "Docked fighters are hidden and can't be hit, travel with the carrier, hull first, then armor, then shields.",
       "type": "text"
     },
     {
-      "text": "A Mod sets the weapon's shape; a variant still sets its damage.",
+      "text": "A docked fighter stays until it is fully repaired, then launches by itself; it can't be ejected early. If the carrier is destroyed, its fighters spill out with whatever HP they had.",
       "type": "text"
     },
     {
-      "text": "Weapon details",
+      "text": "Flak and point defence",
+      "type": "heading"
+    },
+    {
+      "text": "Carrier flak turrets shoot down ordnance first: missiles, torpedoes, Leech pods, bombs and drones.",
+      "type": "text"
+    },
+    {
+      "text": "Bolts, slugs, orbs and beams can't be stopped. With nothing to intercept, flak fires on ships.",
+      "type": "text"
+    },
+    {
+      "text": "Volt, Stormcrown and the Citadel's arcs also zap incoming ordnance; Phantom and Specter needles the Aurora's filaments and Nest drone rounds can't be shot down.",
+      "type": "text"
+    },
+    {
+      "text": "Special mechanics",
+      "type": "heading"
+    },
+    {
+      "text": "Every ship inside, friend or foe.",
+      "type": "text"
+    },
+    {
+      "text": "Stellar orbs  A Nova's orb drifts very slowly and bursts on contact.",
+      "type": "text"
+    },
+    {
+      "text": "A Repair Tender knocks every pod off the moment it starts repairing that ship.",
+      "type": "text"
+    },
+    {
+      "text": "Phase needles  Phantom and Specter needles pass through shields and armor, stick in the hull. If the target dies first, every needle in it bursts at once.",
+      "type": "text"
+    },
+    {
+      "text": "Healing beacon  The Aurora's filaments never miss. Against an enemy they strip shields. An Aurora can't heal itself.",
+      "type": "text"
+    },
+    {
+      "text": "Pierce  A Breaker's slug punches through its target and flies on; the next enemy in line takes half. Each shot also kicks the Breaker back a little.",
+      "type": "text"
+    },
+    {
+      "text": "Tractor beam  The Anchor's tractor pulls its target in, harder against smaller hulls, and burns hotter the closer it gets.",
+      "type": "text"
+    },
+    {
+      "text": "Blasts",
       "type": "heading"
     },
     {
       "kind": "blasts",
-      "src": "art_14_blasts.png",
+      "src": "art_01_blasts.png",
       "type": "image"
     },
     {
       "text": "Each blast hits every enemy inside it for full damage: spread out against them. Drawn to scale.",
       "type": "text"
-    },
-    {
-      "kind": "needle",
-      "src": "art_15_needle.png",
-      "type": "image"
-    },
-    {
-      "text": "Seeker Drones orbit until an enemy is near, then pierce through enemy after enemy.",
-      "type": "text"
-    },
-    {
-      "text": "Seeker drones never target ordnance or debris. Hit damage scales with Mark and Munitions.",
-      "type": "text"
-    },
-    {
-      "kind": "beams",
-      "src": "art_16_beams.png",
-      "type": "image"
-    },
-    {
-      "text": "Tractors burn harder up close and pull targets in; an Ion Lance ramps up on one target.",
-      "type": "text"
-    },
-    {
-      "text": "Proton Torpedoes are built to hunt big hulls.",
-      "type": "text"
-    },
-    {
-      "text": "They do not steer: each flies straight at laser speed, so a ship that moves sideways can slip one.",
-      "type": "text"
     }
   ],
   "id": "combat/mods",
-  "title": "Weapon Mods"
+  "title": "Weapons"
 }

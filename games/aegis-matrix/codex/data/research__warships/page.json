@@ -5,80 +5,94 @@
       "type": "heading"
     },
     {
-      "text": "Unlock each warship class and raise its mark, Mk I through Mk IV. Every class is its own line.",
+      "text": "Unlock each warship class and raise its mark, Mk I through Mk IV; each trait opens its own Shipyard.",
       "type": "text"
     },
     {
-      "text": "A mark applies at once to every ship of that class, built or not yet built, and multiplies with Munitions and Defense research.",
+      "text": "Each row is one class: its unlock and marks in the Basic column, and trait stacks in the Advanced column (Pulsar, then Inhibitor; Breacher; Ravager, then Disruptor). A mark applies at once to every ship of that class, built or not yet built, and multiplies with Munitions and Defense research.",
       "type": "text"
     },
     {
-      "era": "",
-      "line": "Corvettes",
+      "era": "Basic",
+      "line": "",
       "src": "tech_corvette_mk2.png",
       "techs": [
-        "Mk II Corvette"
+        "Mk II Fighters",
+        "Mk III Fighters",
+        "Mk IV Fighters"
       ],
-      "text": "",
+      "text": "Three marks that make every fighter stronger, faster, longer-ranged and quicker to reload.",
       "type": "stack"
     },
     {
-      "era": "",
-      "line": "Corvettes",
-      "src": "tech_corvette_mk3.png",
+      "era": "Advanced",
+      "line": "",
+      "src": "tech_trait_pulsar.png",
       "techs": [
-        "Mk III Corvette"
+        "Pulsar",
+        "Inhibitor"
       ],
-      "text": "",
-      "type": "stack"
-    },
-    {
-      "era": "",
-      "line": "Corvettes",
-      "src": "tech_corvette_mk4.png",
-      "techs": [
-        "Mk IV Corvette"
-      ],
-      "text": "",
+      "text": "Unlocks the Pulsar Shipyard (Glint, Nova, Aurora, Anchor); its second tier unlocks the Inhibitor Shipyard (Volt, Tempest, Stormcrown, Citadel).",
       "type": "stack"
     },
     {
       "era": "Basic",
-      "line": "Destroyers",
+      "line": "",
       "src": "tech_destroyers.png",
       "techs": [
-        "Destroyers",
-        "Mk II Destroyer",
-        "Mk III Destroyer",
-        "Mk IV Destroyer"
+        "Bombers",
+        "Mk II Bombers",
+        "Mk III Bombers",
+        "Mk IV Bombers"
       ],
-      "text": "Unlocks the Destroyer, then three marks that make every destroyer stronger, faster, longer-ranged and quicker to reload.",
+      "text": "Unlocks bombers: the Hammer, and each trait's bomber once its trait is researched; then three marks that make every bomber stronger.",
+      "type": "stack"
+    },
+    {
+      "era": "Advanced",
+      "line": "",
+      "src": "tech_trait_breacher.png",
+      "techs": [
+        "Breacher"
+      ],
+      "text": "Unlocks the Breacher Shipyard: Wasp, Breaker, Railstar and Rampart.",
       "type": "stack"
     },
     {
       "era": "Basic",
-      "line": "Cruisers",
+      "line": "",
       "src": "tech_cruisers.png",
       "techs": [
-        "Cruisers",
-        "Mk II Cruiser",
-        "Mk III Cruiser",
-        "Mk IV Cruiser"
+        "Starships",
+        "Mk II Starships",
+        "Mk III Starships",
+        "Mk IV Starships"
       ],
-      "text": "Unlocks the Cruiser, then three marks that make every cruiser stronger, faster, longer-ranged and quicker to reload.",
+      "text": "Unlocks starships: the Vanguard, and each trait's starship once its trait is researched; then three marks that make every starship stronger.",
+      "type": "stack"
+    },
+    {
+      "era": "Advanced",
+      "line": "",
+      "src": "tech_trait_ravager.png",
+      "techs": [
+        "Ravager",
+        "Disruptor"
+      ],
+      "text": "Unlocks the Ravager Shipyard (Shrike, Shark, Hailstorm, Nest); its second tier unlocks the Disruptor Shipyard (Phantom, Leech, Sunspear, Specter).",
       "type": "stack"
     },
     {
       "era": "Basic",
-      "line": "Carriers",
+      "line": "",
       "src": "tech_carriers.png",
       "techs": [
         "Carriers",
-        "Mk II Carrier",
-        "Mk III Carrier",
-        "Mk IV Carrier"
+        "Mk II Carriers",
+        "Mk III Carriers",
+        "Mk IV Carriers"
       ],
-      "text": "Unlocks the Carrier, then three marks that make every carrier stronger, faster, longer-ranged and quicker to reload.",
+      "text": "Unlocks carriers: the Sovereign, and each trait's carrier once its trait is researched; then three marks that make every carrier stronger.",
       "type": "stack"
     }
   ],

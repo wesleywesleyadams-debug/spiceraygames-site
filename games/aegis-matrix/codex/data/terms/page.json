@@ -16,12 +16,12 @@
     },
     {
       "term": "Shipyard",
-      "text": "Constructor-built station that builds warships, each with the variant and researched Mod you pick.",
+      "text": "Constructor-built station that builds warships: the plain Shipyard builds the generalists, and each trait Shipyard builds that trait's four ships.",
       "type": "term"
     },
     {
       "term": "Class",
-      "text": "The hull a warship was built as, and keeps for life: Corvette, Destroyer, Cruiser or Carrier. You read it off the silhouette.",
+      "text": "A warship's hull type, for life: Fighter, Bomber, Starship or Carrier. It is the first letter of its designation.",
       "type": "term"
     },
     {
@@ -31,12 +31,12 @@
     },
     {
       "term": "Generalist",
-      "text": "A warship built with no variant: full damage to every defense layer.",
+      "text": "A warship with no trait: full damage to every defense layer. Each class has one: Dart, Hammer, Vanguard and Sovereign.",
       "type": "term"
     },
     {
-      "term": "Specialist / variant",
-      "text": "A warship built as a Pulsar, Breacher, Ravager, Disruptor or Inhibitor (Variants research); it stays one for life.",
+      "term": "Trait",
+      "text": "The specialty built into a warship: Pulsar, Breacher, Ravager, Disruptor or Inhibitor. Each class has one ship of each trait, built at that trait's Shipyard.",
       "type": "term"
     },
     {
@@ -60,8 +60,13 @@
       "type": "term"
     },
     {
-      "term": "Mod",
-      "text": "A researched weapon option a Shipyard builds into a warship. Nothing is fitted after a ship is built.",
+      "term": "Hangar",
+      "text": "Damaged fighters dock to be repaired, travel with the carrier and launch again once whole.",
+      "type": "term"
+    },
+    {
+      "term": "Cloak",
+      "text": "The Specter's field: it and nearby allies are hidden until they fire or an enemy comes close.",
       "type": "term"
     },
     {
@@ -101,7 +106,7 @@
     },
     {
       "term": "Bar counts",
-      "text": "Fleet: warships (corvettes, destroyers, cruisers, carriers) and support ships (Scouts, Repair Tenders, Radiation Sail Arrays). Harvesters: Mining Barges and Gas Skimmers. Ships: every ship you own. Constructs: every station you own (starbases, Shipyards, Mining Stations, Frontier Outposts, Warp Gates, Field Wall Generators), built or under construction.",
+      "text": "Fleet: warships (fighters, bombers, starships, carriers) and support ships (Scouts, Repair Tenders, Radiation Sail Arrays). Harvesters: Mining Barges and Gas Skimmers. Ships: every ship you own. Constructs: every station you own (starbases, Shipyards, Mining Stations, Frontier Outposts, Warp Gates, Field Wall Generators), built or under construction.",
       "type": "term"
     },
     {

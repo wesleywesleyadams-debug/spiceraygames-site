@@ -1,11 +1,11 @@
 {
   "blocks": [
     {
-      "text": "Variants",
+      "text": "Traits",
       "type": "heading"
     },
     {
-      "text": "Shipyard specialties and what each hits hardest.",
+      "text": "The five traits, and the layer each one breaks.",
       "type": "text"
     },
     {
@@ -14,75 +14,194 @@
       "type": "image"
     },
     {
-      "text": "A variant costs its generalist's price plus a fee per gun (see Combat > Weapon Mods), and its chevrons and shots wear its color.",
+      "text": "Each trait multiplies a ship's damage against one layer, or gets past the layers altogether; a ship's chevrons and shots wear its trait's color.",
       "type": "text"
     },
     {
-      "text": "What each variant hunts",
-      "type": "heading"
-    },
-    {
-      "src": "art_02_use_generalist.png",
-      "text": "No weak matchup: never far behind against any target. Against starbases every variant does better, and a Disruptor does best.",
-      "title": "Generalist",
-      "type": "card"
-    },
-    {
-      "src": "art_03_use_pulsar.png",
-      "text": "Fleets heavy on cruisers and carriers. Against any warship it is never far worse than a generalist.",
-      "title": "Pulsar",
-      "type": "card"
-    },
-    {
-      "src": "art_04_use_breacher.png",
-      "text": "Destroyers: by the layer math, nothing beats it against them.",
-      "title": "Breacher",
-      "type": "card"
-    },
-    {
-      "src": "art_05_use_reaver.png",
-      "text": "Corvette swarms, and bombarding worlds: it hits population hardest.",
-      "title": "Ravager",
-      "type": "card"
-    },
-    {
-      "src": "art_06_use_disruptor.png",
-      "text": "Carriers and starbases: strongest against both. Weak against corvettes, where it needs more damage than a generalist.",
-      "title": "Disruptor",
-      "type": "card"
-    },
-    {
-      "src": "art_07_use_inhibitor.png",
-      "text": "Cruisers and carriers, cruisers above all. No gain against corvettes or destroyers.",
-      "title": "Inhibitor",
-      "type": "card"
-    },
-    {
-      "text": "What each one does",
-      "type": "heading"
-    },
-    {
-      "kind": "variants_wide",
-      "src": "art_08_variants_wide.png",
-      "type": "image"
-    },
-    {
-      "text": "A variant keeps its class's hull; only its chevrons change color, matching its shots (generalists wear yellow).",
+      "text": "Every class has one ship of each trait, so any mix of classes can still answer shields, armor and hull, plus a generalist with no trait: full damage to every layer.",
       "type": "text"
     },
     {
-      "text": "Which variant against what",
+      "text": "Generalists and traits",
       "type": "heading"
     },
     {
-      "text": "How much base damage it takes to destroy each target, and lower kills faster. This is layer math, not battle results; Combat > Matchups has the measured duels.",
+      "text": "Generalist  No trait: full damage to shields, armor and hull alike. The Dart is the starting warship.",
       "type": "text"
     },
     {
-      "text": "A ship's variant is chosen at the Shipyard (Variants research), and it stacks with the ship's mark (Ships > Marks).",
+      "src": "img_02_ship_dart.png",
+      "text": "",
+      "title": "FDart",
+      "type": "card"
+    },
+    {
+      "src": "img_03_ship_hammer.png",
+      "text": "",
+      "title": "BHammer",
+      "type": "card"
+    },
+    {
+      "src": "img_04_ship_vanguard.png",
+      "text": "",
+      "title": "SVanguard",
+      "type": "card"
+    },
+    {
+      "src": "img_05_ship_sovereign.png",
+      "text": "",
+      "title": "CSovereign",
+      "type": "card"
+    },
+    {
+      "text": "Pulsar  Double damage against shields: strips them fast, then normal damage to armor and hull.",
+      "type": "text"
+    },
+    {
+      "src": "img_06_ship_glint.png",
+      "text": "",
+      "title": "FGlint",
+      "type": "card"
+    },
+    {
+      "src": "img_07_sprite.png",
+      "text": "",
+      "title": "BNova",
+      "type": "card"
+    },
+    {
+      "src": "img_08_ship_aurora.png",
+      "text": "",
+      "title": "SAurora",
+      "type": "card"
+    },
+    {
+      "src": "img_09_sprite.png",
+      "text": "",
+      "title": "CAnchor",
+      "type": "card"
+    },
+    {
+      "text": "Breacher  Double damage against armor.",
+      "type": "text"
+    },
+    {
+      "src": "img_10_ship_wasp.png",
+      "text": "",
+      "title": "FWasp",
+      "type": "card"
+    },
+    {
+      "src": "img_11_sprite.png",
+      "text": "",
+      "title": "BBreaker",
+      "type": "card"
+    },
+    {
+      "src": "img_12_sprite.png",
+      "text": "",
+      "title": "SRailstar",
+      "type": "card"
+    },
+    {
+      "src": "img_13_sprite.png",
+      "text": "",
+      "title": "CRampart",
+      "type": "card"
+    },
+    {
+      "text": "Ravager  Double damage against hull.",
+      "type": "text"
+    },
+    {
+      "src": "img_14_ship_shrike.png",
+      "text": "",
+      "title": "FShrike",
+      "type": "card"
+    },
+    {
+      "src": "img_15_sprite.png",
+      "text": "",
+      "title": "BShark",
+      "type": "card"
+    },
+    {
+      "src": "img_16_sprite.png",
+      "text": "",
+      "title": "SHailstorm",
+      "type": "card"
+    },
+    {
+      "src": "img_17_sprite.png",
+      "text": "",
+      "title": "CNest",
+      "type": "card"
+    },
+    {
+      "text": "Disruptor  Shots skip shields and armor and go straight to the hull, at reduced damage.",
+      "type": "text"
+    },
+    {
+      "src": "img_18_ship_phantom.png",
+      "text": "",
+      "title": "FPhantom",
+      "type": "card"
+    },
+    {
+      "src": "img_19_sprite.png",
+      "text": "",
+      "title": "BLeech",
+      "type": "card"
+    },
+    {
+      "src": "img_20_sprite.png",
+      "text": "",
+      "title": "SSunspear",
+      "type": "card"
+    },
+    {
+      "src": "img_21_sprite.png",
+      "text": "",
+      "title": "CSpecter",
+      "type": "card"
+    },
+    {
+      "src": "img_22_ship_volt.png",
+      "text": "",
+      "title": "FVolt",
+      "type": "card"
+    },
+    {
+      "src": "img_23_sprite.png",
+      "text": "",
+      "title": "BTempest",
+      "type": "card"
+    },
+    {
+      "src": "img_24_ship_stormcrown.png",
+      "text": "",
+      "title": "SStormcrown",
+      "type": "card"
+    },
+    {
+      "src": "img_25_sprite.png",
+      "text": "",
+      "title": "CCitadel",
+      "type": "card"
+    },
+    {
+      "text": "Unlocking traits",
+      "type": "heading"
+    },
+    {
+      "text": "Each trait has its own tech on the Warships research tab, and each tech lets a Constructor raise that trait's Shipyard.",
+      "type": "text"
+    },
+    {
+      "text": "A trait ship needs both its trait and its class; a generalist needs only its class. The Dart needs nothing.",
       "type": "text"
     }
   ],
   "id": "combat/variants",
-  "title": "Variants"
+  "title": "Traits"
 }

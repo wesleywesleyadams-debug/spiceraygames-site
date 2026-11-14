@@ -7,8 +7,8 @@
     {
       "link": "ships/overview",
       "link_folder": "ships__overview",
-      "src": "img_01_ship_destroyer.png",
-      "text": "Class, mark and variant: the three traits of every warship.",
+      "src": "img_01_ship_hammer.png",
+      "text": "Class, mark and trait: what a warship's designation tells you.",
       "title": "Overview",
       "type": "card"
     },

@@ -13,14 +13,14 @@
     },
     {
       "src": "art_03_f_variants.png",
-      "text": "Shipyards turn out specialists, each one tuned to hunt a different kind of prey.",
-      "title": "specialist variants",
+      "text": "Four classes, each with a dependable generalist and five specialists built to break one layer.",
+      "title": "warships",
       "type": "card"
     },
     {
       "src": "art_04_f_mods.png",
-      "text": "Drones, tractor beams, missile salvos, flak, rail guns: arm every fleet to fight its own way.",
-      "title": "weapon Mods",
+      "text": "Ion storms, boarding pods, cloaking fields, rail guns: every ship fights in its own way.",
+      "title": "A weapon of its own",
       "type": "card"
     },
     {
