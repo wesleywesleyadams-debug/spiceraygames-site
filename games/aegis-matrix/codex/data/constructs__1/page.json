@@ -10,19 +10,23 @@
       "type": "image"
     },
     {
-      "text": "The plain Shipyard builds the four generalists; each trait Shipyard builds only its own four ships.",
+      "text": "Each Shipyard builds only its class: the generalist, then every researched trait's ship.",
       "type": "text"
     },
     {
-      "text": "A Constructor builds a plain Shipyard with no research needed; it fabricates the Dart, Hammer, Vanguard and Sovereign.",
+      "text": "Each warship class has its own Shipyard: the Fighter Yard, Bomber Yard, Staryard and Carrier Yard.",
       "type": "text"
     },
     {
-      "text": "Each trait tech lets a Constructor build that trait's Shipyard (Pulsar Shipyard, Breacher Shipyard and so on) at the same price, which fabricates only that trait's four ships.",
+      "text": "A Constructor can raise a Fighter Yard from the start; the other three come from Constructs research.",
       "type": "text"
     },
     {
-      "text": "Every ship still needs its class tech.",
+      "text": "A yard builds its class's generalist and, once a trait is researched, that trait's ship of the class.",
+      "type": "text"
+    },
+    {
+      "text": "Each new ship takes shape inside the yard.",
       "type": "text"
     },
     {

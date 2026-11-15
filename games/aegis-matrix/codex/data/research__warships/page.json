@@ -5,11 +5,11 @@
       "type": "heading"
     },
     {
-      "text": "Unlock each warship class and raise its mark, Mk I through Mk IV; each trait opens its own Shipyard.",
+      "text": "Raise each warship class's mark, Mk I through Mk IV, and research traits that add their ships to every Shipyard.",
       "type": "text"
     },
     {
-      "text": "Each row is one class: its unlock and marks in the Basic column, and trait stacks in the Advanced column (Pulsar, then Inhibitor; Breacher; Ravager, then Disruptor). A mark applies at once to every ship of that class, built or not yet built, and multiplies with Munitions and Defense research.",
+      "text": "Each row is one class: its marks in the Basic column, and trait stacks in the Advanced column (Pulsar, then Inhibitor; Breacher; Ravager, then Disruptor). A mark applies at once to every ship of that class, built or not yet built, and multiplies with Munitions and Defense research.",
       "type": "text"
     },
     {
@@ -32,20 +32,19 @@
         "Pulsar",
         "Inhibitor"
       ],
-      "text": "Unlocks the Pulsar Shipyard (Glint, Nova, Aurora, Anchor); its second tier unlocks the Inhibitor Shipyard (Volt, Tempest, Stormcrown, Citadel).",
+      "text": "Adds the Pulsar ships to every Shipyard (Glint, Nova, Aurora, Anchor); its second tier adds the Inhibitors (Volt, Tempest, Stormcrown, Citadel).",
       "type": "stack"
     },
     {
       "era": "Basic",
       "line": "",
-      "src": "tech_destroyers.png",
+      "src": "tech_destroyer_mk2.png",
       "techs": [
-        "Bombers",
         "Mk II Bombers",
         "Mk III Bombers",
         "Mk IV Bombers"
       ],
-      "text": "Unlocks bombers: the Hammer, and each trait's bomber once its trait is researched; then three marks that make every bomber stronger.",
+      "text": "",
       "type": "stack"
     },
     {
@@ -55,20 +54,19 @@
       "techs": [
         "Breacher"
       ],
-      "text": "Unlocks the Breacher Shipyard: Wasp, Breaker, Railstar and Rampart.",
+      "text": "Adds the Breacher ships to every Shipyard: Wasp, Breaker, Railstar and Rampart.",
       "type": "stack"
     },
     {
       "era": "Basic",
       "line": "",
-      "src": "tech_cruisers.png",
+      "src": "tech_cruiser_mk2.png",
       "techs": [
-        "Starships",
         "Mk II Starships",
         "Mk III Starships",
         "Mk IV Starships"
       ],
-      "text": "Unlocks starships: the Vanguard, and each trait's starship once its trait is researched; then three marks that make every starship stronger.",
+      "text": "",
       "type": "stack"
     },
     {
@@ -79,20 +77,19 @@
         "Ravager",
         "Disruptor"
       ],
-      "text": "Unlocks the Ravager Shipyard (Shrike, Shark, Hailstorm, Nest); its second tier unlocks the Disruptor Shipyard (Phantom, Leech, Sunspear, Specter).",
+      "text": "Adds the Ravager ships to every Shipyard (Shrike, Shark, Hailstorm, Nest); its second tier adds the Disruptors (Phantom, Leech, Sunspear, Specter).",
       "type": "stack"
     },
     {
       "era": "Basic",
       "line": "",
-      "src": "tech_carriers.png",
+      "src": "tech_carrier_mk2.png",
       "techs": [
-        "Carriers",
         "Mk II Carriers",
         "Mk III Carriers",
         "Mk IV Carriers"
       ],
-      "text": "Unlocks carriers: the Sovereign, and each trait's carrier once its trait is researched; then three marks that make every carrier stronger.",
+      "text": "",
       "type": "stack"
     }
   ],

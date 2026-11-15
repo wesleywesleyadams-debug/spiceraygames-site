@@ -16,7 +16,7 @@
     },
     {
       "term": "Shipyard",
-      "text": "Constructor-built station that builds warships: the plain Shipyard builds the generalists, and each trait Shipyard builds that trait's four ships.",
+      "text": "Constructor-built station that builds one class of warship: Fighter Yard, Bomber Yard, Staryard or Carrier Yard. Each builds its class's generalist and every researched trait's ship of that class.",
       "type": "term"
     },
     {
@@ -36,7 +36,7 @@
     },
     {
       "term": "Trait",
-      "text": "The specialty built into a warship: Pulsar, Breacher, Ravager, Disruptor or Inhibitor. Each class has one ship of each trait, built at that trait's Shipyard.",
+      "text": "The specialty built into a warship: Pulsar, Breacher, Ravager, Disruptor or Inhibitor. Each class has one ship of each trait, built at that class's Shipyard once the trait is researched.",
       "type": "term"
     },
     {

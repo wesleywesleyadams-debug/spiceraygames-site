@@ -84,109 +84,109 @@
     },
     {
       "src": "img_14_ship_hammer.png",
-      "text": "needs Bombers\nThe plain bomber: closes to short range and lands huge hits on big ships.",
+      "text": "needs Bomber Yard\nThe plain bomber: closes to short range and lands huge hits on big ships.",
       "title": "BHammer",
       "type": "card"
     },
     {
       "src": "img_15_sprite.png",
-      "text": "needs Bombers + Pulsar\nStrips shields from a whole packed fleet, its own ships included if they are inside.",
+      "text": "needs Bomber Yard + Pulsar\nStrips shields from a whole packed fleet, its own ships included if they are inside.",
       "title": "BNova",
       "type": "card"
     },
     {
       "src": "img_16_sprite.png",
-      "text": "needs Bombers + Breacher\nBreaks armored starships and carriers; each shot kicks it back.",
+      "text": "needs Bomber Yard + Breacher\nBreaks armored starships and carriers; each shot kicks it back.",
       "title": "BBreaker",
       "type": "card"
     },
     {
       "src": "img_17_sprite.png",
-      "text": "needs Bombers + Ravager\nThe finisher: the more a ship has lost, the harder it hits.",
+      "text": "needs Bomber Yard + Ravager\nThe finisher: the more a ship has lost, the harder it hits.",
       "title": "BShark",
       "type": "card"
     },
     {
       "src": "img_18_sprite.png",
-      "text": "needs Bombers + Disruptor\nSteady hull damage; Repair Tenders knock its pods off.",
+      "text": "needs Bomber Yard + Disruptor\nSteady hull damage; Repair Tenders knock its pods off.",
       "title": "BLeech",
       "type": "card"
     },
     {
       "src": "img_19_sprite.png",
-      "text": "needs Bombers + Inhibitor\nParticle laser: no damage itself, but a held lock grows an ion storm that knocks out shields.\nIts storms hit every ship inside, friend or foe.",
+      "text": "needs Bomber Yard + Inhibitor\nLong-range particle laser: no damage itself, but a held lock grows an ion storm that knocks out shields.\nIts storms hit every ship inside, friend or foe.",
       "title": "BTempest",
       "type": "card"
     },
     {
       "src": "img_20_ship_vanguard.png",
-      "text": "needs Starships\nThe line ship: outranges fighters and bombers and grinds down whatever comes close.",
+      "text": "needs Staryard\nThe line ship: outranges fighters and bombers and grinds down whatever comes close.",
       "title": "SVanguard",
       "type": "card"
     },
     {
       "src": "img_21_ship_aurora.png",
-      "text": "needs Starships + Pulsar\nThe fleet's shield medic: breaks enemy shields or refills friendly ones.",
+      "text": "needs Staryard + Pulsar\nThe fleet's shield medic: breaks enemy shields or refills friendly ones.",
       "title": "SAurora",
       "type": "card"
     },
     {
       "src": "img_22_sprite.png",
-      "text": "needs Starships + Breacher\nThe sniper: outranges everything, but turns too slowly to hit fighters up close.",
+      "text": "needs Staryard + Breacher\nThe sniper: outranges everything, but turns too slowly to hit fighters up close.",
       "title": "SRailstar",
       "type": "card"
     },
     {
       "src": "img_23_sprite.png",
-      "text": "needs Starships + Ravager\nArtillery that rains missiles across a whole fleet from long range.",
+      "text": "needs Staryard + Ravager\nArtillery that rains missiles across a whole fleet from long range.",
       "title": "SHailstorm",
       "type": "card"
     },
     {
       "src": "img_24_sprite.png",
-      "text": "needs Starships + Disruptor\nThe executioner: locks one big ship and burns through to its hull.",
+      "text": "needs Staryard + Disruptor\nThe executioner: locks one big ship and burns through to its hull.",
       "title": "SSunspear",
       "type": "card"
     },
     {
       "src": "img_25_ship_stormcrown.png",
-      "text": "needs Starships + Inhibitor\nKeeps a whole fleet's shields down, and zaps incoming ordnance.",
+      "text": "needs Staryard + Inhibitor\nKeeps a whole fleet's shields down, and zaps incoming ordnance.",
       "title": "SStormcrown",
       "type": "card"
     },
     {
       "src": "img_26_ship_sovereign.png",
-      "text": "needs Carriers",
+      "text": "needs Carrier Yard",
       "title": "CSovereign",
       "type": "card"
     },
     {
       "src": "img_27_sprite.png",
-      "text": "needs Carriers + Pulsar\nA tractor beam, a laser.\nThe gravity well: drags one ship into its pulse turrets.",
+      "text": "needs Carrier Yard + Pulsar\nA tractor beam, a laser.\nThe gravity well: drags one ship into its pulse turrets.",
       "title": "CAnchor",
       "type": "card"
     },
     {
       "src": "img_28_sprite.png",
-      "text": "needs Carriers + Breacher\nA wall against swarms and anything that closes in.",
+      "text": "needs Carrier Yard + Breacher\nA wall against swarms and anything that closes in.",
       "title": "CRampart",
       "type": "card"
     },
     {
       "src": "img_29_sprite.png",
-      "text": "needs Carriers + Ravager\nA swarm that pressures everything in a wide radius.",
+      "text": "needs Carrier Yard + Ravager\nA swarm that pressures everything in a wide radius.",
       "title": "CNest",
       "type": "card"
     },
     {
       "src": "img_30_sprite.png",
-      "text": "needs Carriers + Disruptor\nThe ghost carrier: its cloak hides it and every nearby ally.",
+      "text": "needs Carrier Yard + Disruptor\nThe ghost carrier: its cloak hides it and every nearby ally.",
       "title": "CSpecter",
       "type": "card"
     },
     {
       "src": "img_31_sprite.png",
-      "text": "needs Carriers + Inhibitor\nThe fortress, with an Overcharge Pulse against swarms and drones.",
+      "text": "needs Carrier Yard + Inhibitor\nThe fortress, with an Overcharge Pulse against swarms and drones.",
       "title": "CCitadel",
       "type": "card"
     }

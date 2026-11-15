@@ -194,11 +194,15 @@
       "type": "heading"
     },
     {
-      "text": "Each trait has its own tech on the Warships research tab, and each tech lets a Constructor raise that trait's Shipyard.",
+      "text": "Each trait has its own tech on the Warships research tab, and each one adds that trait's four ships to every Shipyard.",
       "type": "text"
     },
     {
-      "text": "A trait ship needs both its trait and its class; a generalist needs only its class. The Dart needs nothing.",
+      "text": "Each class has its own Shipyard: the Fighter Yard is open from the start, and the Bomber Yard, Staryard and Carrier Yard come from Constructs research.",
+      "type": "text"
+    },
+    {
+      "text": "A trait ship needs its trait and its class's Shipyard; a generalist needs only its Shipyard.",
       "type": "text"
     }
   ],

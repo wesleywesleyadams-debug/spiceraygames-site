@@ -16,7 +16,7 @@
       "link": "constructs/1",
       "link_folder": "constructs__1",
       "src": "art_02_shipyard.png",
-      "text": "A Constructor builds a plain Shipyard with no research needed; it fabricates the Dart, Hammer, Vanguard and Sovereign.",
+      "text": "Each warship class has its own Shipyard: the Fighter Yard, Bomber Yard, Staryard and Carrier Yard.",
       "title": "Shipyards",
       "type": "card"
     }

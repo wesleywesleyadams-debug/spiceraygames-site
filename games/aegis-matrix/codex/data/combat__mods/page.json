@@ -73,7 +73,7 @@
       "type": "text"
     },
     {
-      "text": "Tractor beam  The Anchor's tractor pulls its target in, harder against smaller hulls, and burns hotter the closer it gets.",
+      "text": "Tractor beam  The Anchor's tractor pulls its target in until the two hulls meet, harder against smaller hulls, and burns hotter the closer it gets.",
       "type": "text"
     },
     {
@@ -86,7 +86,7 @@
       "type": "image"
     },
     {
-      "text": "Each blast hits every enemy inside it for full damage: spread out against them. Drawn to scale.",
+      "text": "Carrier flak, Shrike and Hailstorm missiles, and the Nova's orb, beside a Dart, drawn to scale. Each blast hits every enemy inside it for full damage.",
       "type": "text"
     }
   ],

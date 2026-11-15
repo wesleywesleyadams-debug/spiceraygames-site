@@ -70,7 +70,7 @@
     },
     {
       "era": "Basic",
-      "line": "Shipyards",
+      "line": "Production",
       "src": "tech_orbital_yards.png",
       "techs": [
         "Orbital Yards",
@@ -78,6 +78,36 @@
         "Shipyard Networks"
       ],
       "text": "Ships are built faster, more with each tier.",
+      "type": "stack"
+    },
+    {
+      "era": "Basic",
+      "line": "Shipyards",
+      "src": "tech_yard_bomber.png",
+      "techs": [
+        "Bomber Yard"
+      ],
+      "text": "Unlocks the Bomber Yard, which builds the Hammer and each researched trait's bomber; bomber marks follow.",
+      "type": "stack"
+    },
+    {
+      "era": "Advanced",
+      "line": "Shipyards",
+      "src": "tech_yard_star.png",
+      "techs": [
+        "Staryard"
+      ],
+      "text": "Unlocks the Staryard, which builds the Vanguard and each researched trait's starship; starship marks follow.",
+      "type": "stack"
+    },
+    {
+      "era": "Experimental",
+      "line": "Shipyards",
+      "src": "tech_yard_carrier.png",
+      "techs": [
+        "Carrier Yard"
+      ],
+      "text": "Unlocks the Carrier Yard, which builds the Sovereign and each researched trait's carrier; carrier marks follow.",
       "type": "stack"
     },
     {
