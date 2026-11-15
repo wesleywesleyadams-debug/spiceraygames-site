@@ -109,12 +109,12 @@
     {
       "src": "img_18_sprite.png",
       "text": "needs Bomber Yard + Disruptor\nSteady hull damage; Repair Tenders knock its pods off.",
-      "title": "BLeech",
+      "title": "BParasite",
       "type": "card"
     },
     {
       "src": "img_19_sprite.png",
-      "text": "needs Bomber Yard + Inhibitor\nLong-range particle laser: no damage itself, but a held lock grows an ion storm that knocks out shields.\nIts storms hit every ship inside, friend or foe.",
+      "text": "needs Bomber Yard + Inhibitor\nLong-range particle laser: no damage itself, but a held lock grows an ion storm that knocks out shields.\nPicks targets away from its own fleet, and its storms strip shields from, burn and slow every other ship inside, friend or foe.",
       "title": "BTempest",
       "type": "card"
     },
