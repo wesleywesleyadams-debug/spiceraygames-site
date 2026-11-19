@@ -89,6 +89,21 @@
       "type": "term"
     },
     {
+      "term": "F1",
+      "text": "Select all starbases",
+      "type": "term"
+    },
+    {
+      "term": "F2",
+      "text": "Select all harvesters",
+      "type": "term"
+    },
+    {
+      "term": "F3",
+      "text": "Select all support ships",
+      "type": "term"
+    },
+    {
       "term": "B",
       "text": "Go to your starbase, then cycle through the others",
       "type": "term"
@@ -106,6 +121,16 @@
     {
       "term": "R",
       "text": "Research",
+      "type": "term"
+    },
+    {
+      "term": "Ctrl + 1-9  /  1-9",
+      "text": "Set / select control group",
+      "type": "term"
+    },
+    {
+      "term": "1-9 twice",
+      "text": "Center on a control group",
       "type": "term"
     },
     {

@@ -30,7 +30,7 @@
     },
     {
       "slot": "Free tech",
-      "text": "Warp Gates research is cheaper and quicker.",
+      "text": "Warp Gates research takes 10 s.",
       "type": "bonus"
     },
     {
@@ -80,8 +80,8 @@
       "line": "Warding",
       "src": "tech_ward_stones.png",
       "techs": [
-        "Ward Stones",
-        "Bound Wards",
+        "Litanies",
+        "Vigils",
         "Unbroken Ward"
       ],
       "text": "Shields recharge even under fire near your fortifications; at the top, ships there are immune to EMP.",

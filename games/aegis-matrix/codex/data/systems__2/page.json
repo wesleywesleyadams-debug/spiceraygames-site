@@ -29,10 +29,6 @@
       "type": "text"
     },
     {
-      "text": "•  Debris ring: size, thickness.",
-      "type": "text"
-    },
-    {
       "text": "•  Twin suns: orbit size and speed (the safe lane moves differently)",
       "type": "text"
     },
@@ -125,7 +121,7 @@
       "type": "text"
     },
     {
-      "text": "Ion storms: ragged clouds of charged gas drift through the system, crackling with lightning.",
+      "text": "Ion storms  When a Tempest's beam holds a target, an ion storm forms there and grows while the beam holds, and storms that touch merge. Every ship inside, friend or foe, loses its shields, moves slower and takes damage. Tempests are immune to every ion storm, their own and the map's.",
       "type": "text"
     },
     {

@@ -1,0 +1,74 @@
+{
+  "blocks": [
+    {
+      "text": "Munitions",
+      "type": "heading"
+    },
+    {
+      "text": "Reload time, fire rate and chamber size: how fast each gun shoots.",
+      "type": "text"
+    },
+    {
+      "text": "Every warship gun is described by three factors.",
+      "type": "text"
+    },
+    {
+      "text": "Reload time  Seconds to rearm one munition.",
+      "type": "text"
+    },
+    {
+      "text": "Fire rate  Munitions fired per second.",
+      "type": "text"
+    },
+    {
+      "text": "Chamber size  The most munitions loaded at once.",
+      "type": "text"
+    },
+    {
+      "text": "Ordinary guns",
+      "type": "heading"
+    },
+    {
+      "text": "Most warships hold one round.",
+      "type": "text"
+    },
+    {
+      "text": "Each reload readies one shot, so their fire rate is one shot per reload, and the panel shows only the reload time.",
+      "type": "text"
+    },
+    {
+      "text": "A burst weapon fires its whole burst each reload.",
+      "type": "text"
+    },
+    {
+      "text": "Chamber ships",
+      "type": "heading"
+    },
+    {
+      "text": "A few warships hold more than one munition. They fire at their own rate until empty and rearm separately.",
+      "type": "text"
+    },
+    {
+      "text": "What changes each factor",
+      "type": "heading"
+    },
+    {
+      "text": "Reload techs  Autoloaders, Heavy Mounts and Scatter Arrays cut reload time for every warship; the cuts add up. Ordinary guns fire faster. Chamber ships keep their fire rate and rearm faster.",
+      "type": "text"
+    },
+    {
+      "text": "For ordinary guns that is the reload; for chamber ships it raises the fire rate, not the rearm speed.",
+      "type": "text"
+    },
+    {
+      "text": "Chamber size  Fixed for each weapon; no tech or mark changes it.",
+      "type": "text"
+    },
+    {
+      "text": "Beams  Sunspear, Tempest and Anchor fire a continuous beam with no munitions, so none of these apply.",
+      "type": "text"
+    }
+  ],
+  "id": "combat/munitions",
+  "title": "Munitions"
+}

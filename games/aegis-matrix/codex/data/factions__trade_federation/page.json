@@ -58,7 +58,7 @@
       "techs": [
         "Galactic Credit"
       ],
-      "text": "",
+      "text": "A cheaper, larger credit line.",
       "type": "stack"
     },
     {
@@ -68,7 +68,7 @@
       "techs": [
         "Preferential Treatment"
       ],
-      "text": "",
+      "text": "An even cheaper, larger credit line.",
       "type": "stack"
     },
     {
@@ -110,7 +110,7 @@
       "techs": [
         "Privateers"
       ],
-      "text": "",
+      "text": "Bombers cost a little more but build much faster.",
       "type": "stack"
     },
     {
@@ -120,7 +120,7 @@
       "techs": [
         "Warlords"
       ],
-      "text": "",
+      "text": "Starships cost a little more but build much faster.",
       "type": "stack"
     },
     {
@@ -142,7 +142,7 @@
       "techs": [
         "Black Markets"
       ],
-      "text": "",
+      "text": "Each kind of Shipyard you own earns spice.",
       "type": "stack"
     },
     {
@@ -152,7 +152,7 @@
       "techs": [
         "Piracy"
       ],
-      "text": "",
+      "text": "Each Outpost earns spice.",
       "type": "stack"
     },
     {
@@ -162,7 +162,7 @@
       "techs": [
         "Smuggling"
       ],
-      "text": "",
+      "text": "Every pop earns a little spice.",
       "type": "stack"
     }
   ],

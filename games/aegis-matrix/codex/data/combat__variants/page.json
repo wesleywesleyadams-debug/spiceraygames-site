@@ -64,7 +64,7 @@
       "type": "card"
     },
     {
-      "src": "img_07_sprite.png",
+      "src": "img_07_ship_nova.png",
       "text": "",
       "title": "BNova",
       "type": "card"
@@ -76,7 +76,7 @@
       "type": "card"
     },
     {
-      "src": "img_09_sprite.png",
+      "src": "img_09_ship_anchor.png",
       "text": "",
       "title": "CAnchor",
       "type": "card"
@@ -92,19 +92,19 @@
       "type": "card"
     },
     {
-      "src": "img_11_sprite.png",
+      "src": "img_11_ship_breaker.png",
       "text": "",
       "title": "BBreaker",
       "type": "card"
     },
     {
-      "src": "img_12_sprite.png",
+      "src": "img_12_ship_railstar.png",
       "text": "",
       "title": "SRailstar",
       "type": "card"
     },
     {
-      "src": "img_13_sprite.png",
+      "src": "img_13_ship_rampart.png",
       "text": "",
       "title": "CRampart",
       "type": "card"
@@ -120,25 +120,25 @@
       "type": "card"
     },
     {
-      "src": "img_15_sprite.png",
+      "src": "img_15_ship_shark.png",
       "text": "",
       "title": "BShark",
       "type": "card"
     },
     {
-      "src": "img_16_sprite.png",
+      "src": "img_16_ship_hailstorm.png",
       "text": "",
       "title": "SHailstorm",
       "type": "card"
     },
     {
-      "src": "img_17_sprite.png",
+      "src": "img_17_ship_nest.png",
       "text": "",
       "title": "CNest",
       "type": "card"
     },
     {
-      "text": "Disruptor  Shots skip shields and armor and go straight to the hull, at reduced damage.",
+      "text": "Disruptor  Shots skip shields and armor and go straight to the hull.",
       "type": "text"
     },
     {
@@ -148,22 +148,26 @@
       "type": "card"
     },
     {
-      "src": "img_19_sprite.png",
+      "src": "img_19_ship_leech.png",
       "text": "",
       "title": "BParasite",
       "type": "card"
     },
     {
-      "src": "img_20_sprite.png",
+      "src": "img_20_ship_sunspear.png",
       "text": "",
       "title": "SSunspear",
       "type": "card"
     },
     {
-      "src": "img_21_sprite.png",
+      "src": "img_21_ship_specter.png",
       "text": "",
       "title": "CSpecter",
       "type": "card"
+    },
+    {
+      "text": "Inhibitor  Each hit knocks the target's shields out for a few seconds before it deals damage, so even the first hit lands in full on armor and hull.",
+      "type": "text"
     },
     {
       "src": "img_22_ship_volt.png",
@@ -172,7 +176,7 @@
       "type": "card"
     },
     {
-      "src": "img_23_sprite.png",
+      "src": "img_23_ship_tempest.png",
       "text": "",
       "title": "BTempest",
       "type": "card"
@@ -184,17 +188,25 @@
       "type": "card"
     },
     {
-      "src": "img_25_sprite.png",
+      "src": "img_25_ship_citadel.png",
       "text": "",
       "title": "CCitadel",
       "type": "card"
+    },
+    {
+      "text": "An Inhibitor can knock out a given ship's shields only so often, however many Inhibitors are firing at it.",
+      "type": "text"
+    },
+    {
+      "text": "Field walls are shields as well as barriers: an Inhibitor hit takes down every wall of that generator network for a few seconds (ships can pass, fire goes through), and they come back with the shield they had. Right-click a wall to attack it; an Inhibitor kept on it holds it down.",
+      "type": "text"
     },
     {
       "text": "Unlocking traits",
       "type": "heading"
     },
     {
-      "text": "Each trait has its own tech on the Warships research tab, and each one adds that trait's four ships to every Shipyard.",
+      "text": "Each trait has its own tech on the Science research tab (Basic Traits and Advanced Traits rows), and each one adds that trait's four ships to every Shipyard.",
       "type": "text"
     },
     {

@@ -15,7 +15,7 @@
       "techs": [
         "Cargo Pods"
       ],
-      "text": "",
+      "text": "Harvesters carry more cargo per load.",
       "type": "stack"
     },
     {
@@ -25,7 +25,7 @@
       "techs": [
         "Bulk Holds"
       ],
-      "text": "",
+      "text": "Harvesters carry even more cargo per load.",
       "type": "stack"
     },
     {
@@ -35,7 +35,7 @@
       "techs": [
         "Logistics Command"
       ],
-      "text": "",
+      "text": "Harvesters carry the most cargo per load.",
       "type": "stack"
     },
     {
@@ -65,8 +65,8 @@
       "line": "Speed",
       "src": "tech_ion_thrusters.png",
       "techs": [
-        "Ion Thrusters",
-        "Fusion Drives",
+        "Fissile Combustors",
+        "Fusion Turbines",
         "Jump Drives"
       ],
       "text": "Ships fly faster, more with each tier; the last tier also lowers upkeep.",
@@ -110,17 +110,7 @@
       "techs": [
         "Omni Thrusters"
       ],
-      "text": "Ships can move sideways and backward, and unlock the Evasive mode.",
-      "type": "stack"
-    },
-    {
-      "era": "Experimental",
-      "line": "Maneuvers",
-      "src": "tech_strafing_runs.png",
-      "techs": [
-        "Strafing Runs"
-      ],
-      "text": "Unlocks the Swarm mode: warships make strafing runs through the enemy.",
+      "text": "Ships can move sideways and backward. Warships on Autopilot use it to keep firing while they travel.",
       "type": "stack"
     }
   ],

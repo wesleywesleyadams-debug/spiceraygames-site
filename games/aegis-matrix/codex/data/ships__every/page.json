@@ -53,16 +53,36 @@
       "type": "card"
     },
     {
+      "h": 151,
       "src": "img_09_ship_glint.png",
-      "text": "needs Pulsar\nCircles at mid range in packs, stripping shields from big ships.",
-      "title": "FGlint",
-      "type": "card"
+      "type": "sprite",
+      "w": 240
     },
     {
+      "text": "needs Pulsar",
+      "type": "text"
+    },
+    {
+      "text": "Circles at mid range in packs, stripping shields from big ships.",
+      "type": "text"
+    },
+    {
+      "h": 151,
       "src": "img_10_ship_wasp.png",
-      "text": "needs Breacher\nLight gatling: a stream of small rounds, double damage to armor; shoots down drones first.\nTurns twice as fast as a Dart, dives in close and orbits tight.",
-      "title": "FWasp",
-      "type": "card"
+      "type": "sprite",
+      "w": 240
+    },
+    {
+      "text": "needs Breacher",
+      "type": "text"
+    },
+    {
+      "text": "Light gatling: a stream of small rounds, double damage to armor; shoots down drones first.",
+      "type": "text"
+    },
+    {
+      "text": "Turns twice as fast as a Dart, dives in close and orbits tight.",
+      "type": "text"
     },
     {
       "src": "img_11_ship_shrike.png",
@@ -71,10 +91,26 @@
       "type": "card"
     },
     {
+      "h": 151,
       "src": "img_12_ship_phantom.png",
-      "text": "needs Disruptor\nNeedles slip past shields and armor and can't be shot down.",
-      "title": "FPhantom",
-      "type": "card"
+      "type": "sprite",
+      "w": 240
+    },
+    {
+      "text": "needs Disruptor",
+      "type": "text"
+    },
+    {
+      "text": "Disruptor trait: Its damage skips shields and armor and goes straight to the hull.",
+      "type": "text"
+    },
+    {
+      "text": "Phase needles  Phantom and Specter needles pass through shields and armor, stick in the hull, burn, then burst in a small blast. If the target dies first, every needle in it bursts at once.",
+      "type": "text"
+    },
+    {
+      "text": "Needles slip past shields and armor and can't be shot down.",
+      "type": "text"
     },
     {
       "src": "img_13_ship_volt.png",
@@ -83,68 +119,128 @@
       "type": "card"
     },
     {
+      "h": 189,
       "src": "img_14_ship_hammer.png",
-      "text": "needs Bomber Yard\nThe plain bomber: closes to short range and lands huge hits on big ships.",
-      "title": "BHammer",
-      "type": "card"
+      "type": "sprite",
+      "w": 240
     },
     {
-      "src": "img_15_sprite.png",
-      "text": "needs Bomber Yard + Pulsar\nStrips shields from a whole packed fleet, its own ships included if they are inside.",
-      "title": "BNova",
-      "type": "card"
+      "text": "needs Bomber Yard",
+      "type": "text"
     },
     {
-      "src": "img_16_sprite.png",
-      "text": "needs Bomber Yard + Breacher\nBreaks armored starships and carriers; each shot kicks it back.",
-      "title": "BBreaker",
-      "type": "card"
+      "text": "Heavy bolt: one very slow, very heavy shot.",
+      "type": "text"
     },
     {
-      "src": "img_17_sprite.png",
-      "text": "needs Bomber Yard + Ravager\nThe finisher: the more a ship has lost, the harder it hits.",
-      "title": "BShark",
-      "type": "card"
+      "text": "The plain bomber: closes to short range and lands huge hits on big ships.",
+      "type": "text"
     },
     {
-      "src": "img_18_sprite.png",
-      "text": "needs Bomber Yard + Disruptor\nSteady hull damage; Repair Tenders knock its pods off.",
+      "h": 189,
+      "src": "img_15_ship_nova.png",
+      "type": "sprite",
+      "w": 240
+    },
+    {
+      "text": "needs Bomber Yard + Pulsar",
+      "type": "text"
+    },
+    {
+      "text": "Strips shields from a whole packed fleet, its own ships included if they are inside.",
+      "type": "text"
+    },
+    {
+      "h": 189,
+      "src": "img_16_ship_breaker.png",
+      "type": "sprite",
+      "w": 240
+    },
+    {
+      "text": "needs Bomber Yard + Breacher",
+      "type": "text"
+    },
+    {
+      "text": "Breaks armored starships and carriers; each shot kicks it back.",
+      "type": "text"
+    },
+    {
+      "h": 189,
+      "src": "img_17_ship_shark.png",
+      "type": "sprite",
+      "w": 240
+    },
+    {
+      "text": "needs Bomber Yard + Ravager",
+      "type": "text"
+    },
+    {
+      "text": "The finisher: the more a ship has lost, the harder it hits.",
+      "type": "text"
+    },
+    {
+      "src": "img_18_ship_leech.png",
+      "text": "needs Bomber Yard + Disruptor\nDisruptor trait: Its damage skips shields and armor and goes straight to the hull.\nSteady hull damage; Repair Tenders knock its pods off.",
       "title": "BParasite",
       "type": "card"
     },
     {
-      "src": "img_19_sprite.png",
-      "text": "needs Bomber Yard + Inhibitor\nLong-range particle laser: no damage itself, but a held lock grows an ion storm that knocks out shields.\nPicks targets away from its own fleet, and its storms strip shields from, burn and slow every other ship inside, friend or foe.",
+      "src": "img_19_ship_tempest.png",
+      "text": "needs Bomber Yard + Inhibitor\nLong-range particle laser: light damage itself, but a held lock grows an ion storm that knocks out shields.\nPicks targets away from its own fleet, and its storms strip shields from, burn and slow every other ship inside, friend or foe.",
       "title": "BTempest",
       "type": "card"
     },
     {
+      "h": 260,
       "src": "img_20_ship_vanguard.png",
-      "text": "needs Staryard\nThe line ship: outranges fighters and bombers and grinds down whatever comes close.",
-      "title": "SVanguard",
-      "type": "card"
+      "type": "sprite",
+      "w": 420
     },
     {
+      "text": "needs Staryard",
+      "type": "text"
+    },
+    {
+      "text": "The line ship: outranges fighters and bombers and grinds down whatever comes close.",
+      "type": "text"
+    },
+    {
+      "h": 260,
       "src": "img_21_ship_aurora.png",
-      "text": "needs Staryard + Pulsar\nThe fleet's shield medic: breaks enemy shields or refills friendly ones.",
-      "title": "SAurora",
-      "type": "card"
+      "type": "sprite",
+      "w": 420
     },
     {
-      "src": "img_22_sprite.png",
-      "text": "needs Staryard + Breacher\nThe sniper: outranges everything, but turns too slowly to hit fighters up close.",
-      "title": "SRailstar",
-      "type": "card"
+      "text": "needs Staryard + Pulsar",
+      "type": "text"
     },
     {
-      "src": "img_23_sprite.png",
+      "text": "The fleet's shield medic: breaks enemy shields or refills friendly ones.",
+      "type": "text"
+    },
+    {
+      "h": 260,
+      "src": "img_22_ship_railstar.png",
+      "type": "sprite",
+      "w": 420
+    },
+    {
+      "text": "needs Staryard + Breacher",
+      "type": "text"
+    },
+    {
+      "text": "The sniper: outranges everything, but turns too slowly to hit fighters up close.",
+      "type": "text"
+    },
+    {
+      "src": "img_23_ship_hailstorm.png",
       "text": "needs Staryard + Ravager\nArtillery that rains missiles across a whole fleet from long range.",
       "title": "SHailstorm",
       "type": "card"
     },
     {
-      "src": "img_24_sprite.png",
-      "text": "needs Staryard + Disruptor\nThe executioner: locks one big ship and burns through to its hull.",
+      "src": "img_24_ship_sunspear.png",
+      "text": "needs Staryard + Disruptor\nDisruptor trait: Its damage skips shields and armor and goes straight to the hull.\nThe executioner: locks one big ship and burns through to its hull.",
       "title": "SSunspear",
       "type": "card"
     },
@@ -161,32 +257,44 @@
       "type": "card"
     },
     {
-      "src": "img_27_sprite.png",
-      "text": "needs Carrier Yard + Pulsar\nA tractor beam, a laser.\nThe gravity well: drags one ship into its pulse turrets.",
-      "title": "CAnchor",
-      "type": "card"
+      "h": 336,
+      "src": "img_27_ship_anchor.png",
+      "type": "sprite",
+      "w": 420
     },
     {
-      "src": "img_28_sprite.png",
+      "text": "needs Carrier Yard + Pulsar",
+      "type": "text"
+    },
+    {
+      "text": "Tractor Beam: beam, pulls only, no damage",
+      "type": "text"
+    },
+    {
+      "text": "The gravity well: drags one ship into its pulse turrets.",
+      "type": "text"
+    },
+    {
+      "src": "img_28_ship_rampart.png",
       "text": "needs Carrier Yard + Breacher\nA wall against swarms and anything that closes in.",
       "title": "CRampart",
       "type": "card"
     },
     {
-      "src": "img_29_sprite.png",
+      "src": "img_29_ship_nest.png",
       "text": "needs Carrier Yard + Ravager\nA swarm that pressures everything in a wide radius.",
       "title": "CNest",
       "type": "card"
     },
     {
-      "src": "img_30_sprite.png",
-      "text": "needs Carrier Yard + Disruptor\nThe ghost carrier: its cloak hides it and every nearby ally.",
+      "src": "img_30_ship_specter.png",
+      "text": "needs Carrier Yard + Disruptor\nDisruptor trait: Its damage skips shields and armor and goes straight to the hull.\nThe ghost carrier: its cloak hides it and every nearby ally.",
       "title": "CSpecter",
       "type": "card"
     },
     {
-      "src": "img_31_sprite.png",
-      "text": "needs Carrier Yard + Inhibitor\nThe fortress, with an Overcharge Pulse against swarms and drones.",
+      "src": "img_31_ship_citadel.png",
+      "text": "needs Carrier Yard + Inhibitor\nThe fortress: arcs open shields and zap incoming ordnance.",
       "title": "CCitadel",
       "type": "card"
     }

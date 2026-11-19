@@ -5,7 +5,7 @@
       "type": "heading"
     },
     {
-      "text": "Faster research and other research upgrades.",
+      "text": "Faster research and other research upgrades, and the traits that add their ships to every Shipyard.",
       "type": "text"
     },
     {
@@ -42,6 +42,56 @@
         "Grand Academies"
       ],
       "text": "Laboratories make more research tokens, more with each tier.",
+      "type": "stack"
+    },
+    {
+      "era": "Basic",
+      "line": "Basic Traits",
+      "src": "tech_trait_pulsar.png",
+      "techs": [
+        "Pulsar"
+      ],
+      "text": "Adds the Pulsar ships to every Shipyard: Glint, Nova, Aurora and Anchor.",
+      "type": "stack"
+    },
+    {
+      "era": "Advanced",
+      "line": "Basic Traits",
+      "src": "tech_trait_breacher.png",
+      "techs": [
+        "Breacher"
+      ],
+      "text": "Adds the Breacher ships to every Shipyard: Wasp, Breaker, Railstar and Rampart.",
+      "type": "stack"
+    },
+    {
+      "era": "Experimental",
+      "line": "Basic Traits",
+      "src": "tech_trait_ravager.png",
+      "techs": [
+        "Ravager"
+      ],
+      "text": "Adds the Ravager ships to every Shipyard: Shrike, Shark, Hailstorm and Nest.",
+      "type": "stack"
+    },
+    {
+      "era": "Basic",
+      "line": "Advanced Traits",
+      "src": "tech_trait_inhibitor.png",
+      "techs": [
+        "Inhibitor"
+      ],
+      "text": "Adds the Inhibitor ships to every Shipyard: Volt, Tempest, Stormcrown and Citadel.",
+      "type": "stack"
+    },
+    {
+      "era": "Experimental",
+      "line": "Advanced Traits",
+      "src": "tech_trait_disruptor.png",
+      "techs": [
+        "Disruptor"
+      ],
+      "text": "Adds the Disruptor ships to every Shipyard: Phantom, Parasite, Sunspear and Specter.",
       "type": "stack"
     }
   ],

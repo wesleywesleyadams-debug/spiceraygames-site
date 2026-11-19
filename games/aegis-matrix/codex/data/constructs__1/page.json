@@ -14,10 +14,6 @@
       "type": "text"
     },
     {
-      "text": "Each warship class has its own Shipyard: the Fighter Yard, Bomber Yard, Staryard and Carrier Yard.",
-      "type": "text"
-    },
-    {
       "text": "A Constructor can raise a Fighter Yard from the start; the other three come from Constructs research.",
       "type": "text"
     },

@@ -26,7 +26,7 @@
     },
     {
       "term": "Mark",
-      "text": "How refined a class is, Mk I to Mk IV, bought on the Warships research tab. It applies to every ship of that class at once.",
+      "text": "How refined a ship model is, Mk I to Mk IV, bought on the Warships research tab. It applies to every ship of that model at once.",
       "type": "term"
     },
     {
@@ -76,7 +76,7 @@
     },
     {
       "term": "Mega Shield",
-      "text": "Touching Radiation Sail Array bubbles of yours merged into one. Its points are their sum, every hit is shared among them by charge. If they drift apart, each keeps its share as its own bubble.",
+      "text": "Touching Radiation Sail Array bubbles of yours merged into one. If they drift apart, each keeps its share as its own bubble.",
       "type": "term"
     },
     {
@@ -96,7 +96,7 @@
     },
     {
       "term": "Bombard",
-      "text": "Firing on an enemy planet to kill its population; at zero pops its buildings are destroyed and it goes neutral.",
+      "text": "Firing on an enemy world: its shield falls first, then its buildings, then its pops. At zero pops anything left on it is destroyed and it goes neutral.",
       "type": "term"
     },
     {

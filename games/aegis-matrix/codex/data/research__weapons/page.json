@@ -5,7 +5,7 @@
       "type": "heading"
     },
     {
-      "text": "Weapon output: damage, rate of fire, penetration, and shot speed with range.",
+      "text": "Weapon output: damage, reload, penetration, and shot speed with range.",
       "type": "text"
     },
     {
@@ -22,14 +22,14 @@
     },
     {
       "era": "Advanced",
-      "line": "Fire Rate",
+      "line": "Reload",
       "src": "tech_autoloaders.png",
       "techs": [
         "Autoloaders",
         "Heavy Mounts",
         "Scatter Arrays"
       ],
-      "text": "Warships fire faster and lost drones return sooner, more with each tier.",
+      "text": "Every warship reloads faster: ordinary guns fire faster, and magazines, pods and drones refill sooner, more with each tier.",
       "type": "stack"
     },
     {

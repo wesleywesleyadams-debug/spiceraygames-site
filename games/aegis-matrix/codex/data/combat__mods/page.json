@@ -21,7 +21,7 @@
       "type": "heading"
     },
     {
-      "text": "Docked fighters are hidden and can't be hit, travel with the carrier, hull first, then armor, then shields.",
+      "text": "Every carrier has a hangar for fighters of any kind. A damaged fighter near a carrier with room docks on its own, or whenever you send it there. Docked fighters are hidden and can't be hit, travel with the carrier and are repaired, hull first, then armor, then shields.",
       "type": "text"
     },
     {
@@ -41,7 +41,7 @@
       "type": "text"
     },
     {
-      "text": "Volt, Stormcrown and the Citadel's arcs also zap incoming ordnance; Phantom and Specter needles the Aurora's filaments and Nest drone rounds can't be shot down.",
+      "text": "Volt, Stormcrown and the Citadel's arcs also zap incoming ordnance; Phantom and Specter needles, the Aurora's filaments and Nest drone rounds can't be shot down.",
       "type": "text"
     },
     {
@@ -49,23 +49,27 @@
       "type": "heading"
     },
     {
-      "text": "Every ship inside, friend or foe, loses its shields. Tempests are immune to every ion storm, their own and the map's.",
+      "text": "Specter cloak  The Specter and every allied ship near it are hidden from the enemy. A ship that fires is revealed for a moment. The field drops when an enemy ship comes close, and returns once the area has been clear for a while.",
       "type": "text"
     },
     {
-      "text": "Stellar orbs  A Nova's orb drifts very slowly and bursts on contact.",
+      "text": "Ion storms  When a Tempest's beam holds a target, an ion storm forms there and grows while the beam holds, and storms that touch merge. Every ship inside, friend or foe, loses its shields, moves slower and takes damage. Tempests are immune to every ion storm, their own and the map's.",
       "type": "text"
     },
     {
-      "text": "A Repair Tender knocks every pod off the moment it starts repairing that ship.",
+      "text": "Stellar orbs  A Nova's orb drifts very slowly and bursts on contact into a wide blast that hits every ship inside, your own and your allies' included.",
       "type": "text"
     },
     {
-      "text": "Phase needles  Phantom and Specter needles pass through shields and armor, stick in the hull. If the target dies first, every needle in it bursts at once.",
+      "text": "Boarding pods  Parasite pods latch onto a hull and drill into it for a while. A Repair Tender knocks every pod off the moment it starts repairing that ship.",
       "type": "text"
     },
     {
-      "text": "Healing beacon  The Aurora's filaments never miss. Against an enemy they strip shields. An Aurora can't heal itself.",
+      "text": "Phase needles  Phantom and Specter needles pass through shields and armor, stick in the hull, burn, then burst in a small blast. If the target dies first, every needle in it bursts at once.",
+      "type": "text"
+    },
+    {
+      "text": "Healing beacon  The Aurora's filaments never miss. Against an enemy they strip shields; on an ally with knocked-out or low shields they restore shields and bring knocked-out shields back online. An Aurora can't heal itself.",
       "type": "text"
     },
     {
@@ -73,7 +77,11 @@
       "type": "text"
     },
     {
-      "text": "Tractor beam  The Anchor's tractor pulls its target in until the two hulls meet, harder against smaller hulls, and burns hotter the closer it gets.",
+      "text": "Missing-HP bonus  A Shark's torpedo hits harder the more HP its target has already lost, before its Ravager bonus against hull.",
+      "type": "text"
+    },
+    {
+      "text": "Tractor beam  The Anchor's tractor pulls its target in, small ships fastest and carriers slowest. It deals no damage.",
       "type": "text"
     },
     {

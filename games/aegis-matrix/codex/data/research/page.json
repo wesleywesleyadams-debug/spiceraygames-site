@@ -16,7 +16,7 @@
       "link": "research/warships",
       "link_folder": "research__warships",
       "src": "img_02_tab_warships.png",
-      "text": "Raise each warship class's mark, Mk I through Mk IV, and research traits that add their ships to every Shipyard.",
+      "text": "Raise each ship model's mark, Mk I through Mk IV.",
       "title": "Warships",
       "type": "card"
     },
@@ -32,7 +32,7 @@
       "link": "research/weapons",
       "link_folder": "research__weapons",
       "src": "img_04_tab_weapons.png",
-      "text": "Weapon output: damage, rate of fire, penetration, and shot speed with range.",
+      "text": "Weapon output: damage, reload, penetration, and shot speed with range.",
       "title": "Munitions",
       "type": "card"
     },
@@ -40,7 +40,7 @@
       "link": "research/science",
       "link_folder": "research__science",
       "src": "img_05_tab_science.png",
-      "text": "Faster research and other research upgrades.",
+      "text": "Faster research and other research upgrades, and the traits that add their ships to every Shipyard.",
       "title": "Science",
       "type": "card"
     },

@@ -22,7 +22,7 @@
       "type": "image"
     },
     {
-      "text": "A new mark upgrades every ship of that class at once, including those already built; a ship's class and trait never change.",
+      "text": "A new mark upgrades every ship of that model at once (every Glint, say), including those already built; a ship's class and trait never change.",
       "type": "text"
     }
   ],

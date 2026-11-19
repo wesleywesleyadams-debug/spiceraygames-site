@@ -63,7 +63,7 @@
       "techs": [
         "Rationing",
         "Gene Clinics",
-        "Gene Forges"
+        "Artificial Wombs"
       ],
       "text": "Pops grow faster, more with each tier.",
       "type": "stack"
@@ -134,7 +134,7 @@
       "src": "tech_solar_collectors.png",
       "techs": [
         "Solar Collectors",
-        "Plasma Reactors",
+        "Photosynthetic Mediums",
         "Dark Matter Reactors"
       ],
       "text": "Power Plants produce faster, more with each tier.",

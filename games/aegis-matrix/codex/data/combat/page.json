@@ -48,8 +48,16 @@
       "link": "combat/engagement",
       "link_folder": "combat__engagement",
       "src": "img_06_tab_tactics.png",
-      "text": "Stances and modes: how your ships choose their fights.",
+      "text": "Orders, stances and modes: how your ships choose their fights.",
       "title": "Stance & Modes",
+      "type": "card"
+    },
+    {
+      "link": "combat/munitions",
+      "link_folder": "combat__munitions",
+      "src": "img_07_icon_stat_reload.png",
+      "text": "Reload time, fire rate and chamber size: how fast each gun shoots.",
+      "title": "Munitions",
       "type": "card"
     }
   ],

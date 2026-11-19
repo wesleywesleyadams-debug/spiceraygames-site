@@ -43,17 +43,19 @@
       "type": "card"
     },
     {
+      "src": "img_06_ship_fwg.png",
+      "text": "Needs Field Walls research. Upkeep grows with the length of its walls.",
+      "title": "Field Wall Generator",
+      "type": "card"
+    },
+    {
       "text": "Stats read cost, build time, shield / armor / hull, guns and upkeep. Every construct gun is a standard ship laser.",
       "type": "text"
     },
     {
       "kind": "gun_reach",
-      "src": "art_06_gun_reach.png",
+      "src": "art_07_gun_reach.png",
       "type": "image"
-    },
-    {
-      "text": "Construct guns get flat extra reach, so every gun hits a fighter at max range from any angle.",
-      "type": "text"
     },
     {
       "text": "Construct guns are lasers, and the bonus ignores Munitions research.",

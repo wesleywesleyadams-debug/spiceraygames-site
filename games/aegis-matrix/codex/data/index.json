@@ -43,6 +43,11 @@
           "folder": "combat__engagement",
           "id": "combat/engagement",
           "title": "Stance & Modes"
+        },
+        {
+          "folder": "combat__munitions",
+          "id": "combat/munitions",
+          "title": "Munitions"
         }
       ],
       "folder": "combat",
@@ -346,6 +351,11 @@
       "folder": "combat__engagement",
       "id": "combat/engagement",
       "title": "Stance & Modes"
+    },
+    {
+      "folder": "combat__munitions",
+      "id": "combat/munitions",
+      "title": "Munitions"
     },
     {
       "folder": "ships",
