@@ -35,7 +35,7 @@
     },
     {
       "slot": "Quirk",
-      "text": "Revolving Credit Line: spend now on credit and pay it back over time.",
+      "text": "Revolving Credit Line: buying something on credit costs nothing up front: when you order it, its cost plus interest joins your debt, and it's built at normal speed.",
       "type": "bonus"
     },
     {
@@ -58,7 +58,7 @@
       "techs": [
         "Galactic Credit"
       ],
-      "text": "A cheaper, larger credit line.",
+      "text": "Credit costs less interest.",
       "type": "stack"
     },
     {
@@ -68,7 +68,7 @@
       "techs": [
         "Preferential Treatment"
       ],
-      "text": "An even cheaper, larger credit line.",
+      "text": "Credit costs even less interest.",
       "type": "stack"
     },
     {
@@ -78,7 +78,7 @@
       "techs": [
         "Debt Forgiveness"
       ],
-      "text": "Wipes out all debt, once.",
+      "text": "Wipes out all debt and collections, once.",
       "type": "stack"
     },
     {

@@ -24,7 +24,7 @@
       "src": "tech_field_walls.png",
       "techs": [
         "Field Walls",
-        "Armored Field Walls"
+        "Blast Doors"
       ],
       "text": "Unlocks the Field Wall Generator: a shield bubble on its own; linked generators raise walls that stop enemy ships and fire.",
       "type": "stack"

@@ -74,6 +74,11 @@
       "type": "term"
     },
     {
+      "term": "Hold Alt",
+      "text": "Show every HP arc, not just damaged ones",
+      "type": "term"
+    },
+    {
       "term": "T",
       "text": "Stop",
       "type": "term"

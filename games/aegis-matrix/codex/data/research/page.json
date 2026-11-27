@@ -24,7 +24,7 @@
       "link": "research/defense",
       "link_folder": "research__defense",
       "src": "img_03_tab_defense.png",
-      "text": "Ship toughness: the three damage layers (shields, armor, hull), plus deflectors, which soak a slice of every hit first. Pick a line and commit.",
+      "text": "Ship toughness: the three damage layers (shields, armor, hull), plus deflectors, which soak a slice of every hit first.",
       "title": "Defense",
       "type": "card"
     },
