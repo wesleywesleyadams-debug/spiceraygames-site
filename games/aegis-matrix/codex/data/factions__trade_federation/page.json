@@ -35,7 +35,7 @@
     },
     {
       "slot": "Quirk",
-      "text": "Revolving Credit Line: buying something on credit costs nothing up front: when you order it, its cost plus interest joins your debt, and it's built at normal speed.",
+      "text": "Revolving Credit Line: buying something on credit costs nothing when you place the order. It's built at normal speed, and you start paying for it, with interest, once it's finished.",
       "type": "bonus"
     },
     {
