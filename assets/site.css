@@ -29,7 +29,6 @@ header.top nav a:hover,header.top nav a.on{color:var(--accent)}
 .hero-inner{position:relative;z-index:1;padding:24px 16px}
 .hero .logo{width:min(640px,90vw)}
 .hero h1{margin:0;font-size:clamp(2rem,7vw,3.6rem);letter-spacing:.18em;text-transform:uppercase;color:var(--warm);text-shadow:0 4px 0 #000}
-.hero .sub{margin:4px 0 0;color:var(--warm);text-transform:uppercase;letter-spacing:.35em;font-weight:700;font-size:clamp(1rem,3vw,1.5rem);text-shadow:0 3px 0 #000}
 .tag{font-size:1.05rem;margin:12px auto 20px;display:inline-block;padding:6px 12px;background:rgba(8,9,18,.8);border:2px solid var(--line)}
 .btn{display:inline-block;padding:10px 18px;border:2px solid var(--accent);background:var(--panel);color:var(--accent);text-decoration:none;text-transform:uppercase;letter-spacing:.1em;font-size:.85rem}
 .btn[aria-disabled=true]{border-color:var(--dim);color:var(--dim);cursor:default}

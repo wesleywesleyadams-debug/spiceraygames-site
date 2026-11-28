@@ -21,7 +21,7 @@ def head(title, desc):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title}</title>
 <meta name="description" content="{desc}">
-<link rel="stylesheet" href="/assets/site.css?v=5">
+<link rel="stylesheet" href="/assets/site.css?v=4">
 </head>
 <body>
 """
@@ -62,7 +62,7 @@ FOOTER = f"""<footer>
 AEGIS_CARD = """<a class="gamecard" href="/games/aegis-matrix/">
   <div class="shot"><img src="/assets/logo_aegis_matrix.png" alt="Aegis Matrix"></div>
   <div>
-    <h3>Aegis Matrix&#8482;: Spice Eclipse</h3>
+    <h3>Aegis Matrix&#8482;</h3>
     <p>A pixel-art space RTS. Lead one of three distinct factions, research a deep tech grid, and command fleets in real-time battles for star systems.</p>
     <span class="more">View game &rarr;</span>
   </div>
@@ -93,11 +93,10 @@ PAGES = {
 </main>
 """ + FOOTER,
 
-    "games/aegis-matrix/index.html": head("Aegis Matrix: Spice Eclipse – Spiceray Games", "Aegis Matrix: Spice Eclipse is a pixel-art space RTS by Spiceray Games.") + header("games") + game_tabs("home") + """
+    "games/aegis-matrix/index.html": head("Aegis Matrix – Spiceray Games", "Aegis Matrix is a pixel-art space RTS by Spiceray Games.") + header("games") + game_tabs("home") + """
 <div class="hero">
   <div class="hero-inner">
     <img class="logo" src="/assets/logo_aegis_matrix.png" alt="Aegis Matrix">
-    <p class="sub">Spice Eclipse</p>
     <p class="tag">A pixel-art space RTS. Build, research, and command your fleet across the stars.</p>
     <!-- Swap for the Steam link once the store page is live -->
     <a class="btn" aria-disabled="true">Steam page coming soon</a>
@@ -106,7 +105,7 @@ PAGES = {
 
 <main class="wrap">
   <section>
-    <h2>Aegis Matrix&#8482;: Spice Eclipse</h2>
+    <h2>Aegis Matrix&#8482;</h2>
     <p>Lead one of several distinct factions in real-time battles for star systems. Each faction plays differently, with its own technologies and strengths. Expand across planets, mine resources, research technology, and fight fleets that adapt to how you play.</p>
     <div class="grid">
       <div class="card"><h3>Distinct factions</h3><p>The Trade Federation, the Hive Mind and the Eldar Covenant, each with its own tech tree and bonuses.</p></div>
@@ -128,7 +127,7 @@ PAGES = {
 <main class="wrap">
   <section>
     <h2>The studio</h2>
-    <p>Spiceray Games is an independent studio. Aegis Matrix: Spice Eclipse is its first game, built in the Godot engine.</p>
+    <p>Spiceray Games is an independent studio. Aegis Matrix is its first game, built in the Godot engine.</p>
     <p>Gameplay videos and streams are welcome, including monetised ones.</p>
     <h2>Contact</h2>
     <p>General: <a href="mailto:hello@spiceraygames.com">hello@spiceraygames.com</a></p>
